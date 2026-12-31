@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Publications on Vraka Lab</title>
+    <link>https://vrakalab.science/pubs/</link>
+    <description>Recent content in Publications on Vraka Lab</description>
+    <generator>Hugo</generator>
+    <language>en-US</language>
+    <lastBuildDate>Fri, 18 Apr 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://vrakalab.science/pubs/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Adaptation of a Commercially Available Module for the Production of alpha-[11C]methyl-L-tryptophan ([11C]AMT) for Human Use</title>
+      <link>https://vrakalab.science/pubs/amt_synthesis/</link>
+      <pubDate>Fri, 18 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://vrakalab.science/pubs/amt_synthesis/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Enhancing Blood–Brain Barrier Penetration Prediction by Machine Learning-Based Integration of Novel and Existing, In Silico and Experimental Molecular Parameters from a Standardized Database</title>
+      <link>https://vrakalab.science/pubs/blood_brain_prediction/</link>
+      <pubDate>Tue, 04 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>https://vrakalab.science/pubs/blood_brain_prediction/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>RadioFlow Cytometry Reveals That [18F]FDG Uptake in K-RAS Lung Cancer Is Driven by Immune Cells: An Analysis on a Single-Cell Level</title>
+      <link>https://vrakalab.science/pubs/radioflo_cytometry/</link>
+      <pubDate>Mon, 03 Feb 2025 00:00:00 +0000</pubDate>
+      <guid>https://vrakalab.science/pubs/radioflo_cytometry/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Systemic Metabolic and Volumetric Assessment via Whole-Body [18F]FDG-PET/CT: Pancreas Size Predicts Cachexia in Head and Neck Squamous Cell Carcinoma</title>
+      <link>https://vrakalab.science/pubs/pancreas_cachexia/</link>
+      <pubDate>Mon, 30 Sep 2024 00:00:00 +0000</pubDate>
+      <guid>https://vrakalab.science/pubs/pancreas_cachexia/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Rapid, High-Yield Enzymatic Synthesis of n.c.a. 6-[18F]Fluorodopamine (6-[18F]FDA) for In Vivo Application</title>
+      <link>https://vrakalab.science/pubs/fda_synthesis/</link>
+      <pubDate>Wed, 06 Jul 2022 00:00:00 +0000</pubDate>
+      <guid>https://vrakalab.science/pubs/fda_synthesis/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>First-in-Humans Brain PET Imaging of the GluN2B-Containing N-methyl-d-aspartate Receptor with (R)-11C-Me-NB1</title>
+      <link>https://vrakalab.science/pubs/glun2b/</link>
+      <pubDate>Wed, 01 Jun 2022 00:00:00 +0000</pubDate>
+      <guid>https://vrakalab.science/pubs/glun2b/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Simultaneous radiomethylation of [11C]harmine and [11C]DASB and kinetic modeling approach for serotonergic brain imaging in the same individual</title>
+      <link>https://vrakalab.science/pubs/radiomethylation/</link>
+      <pubDate>Mon, 28 Feb 2022 00:00:00 +0000</pubDate>
+      <guid>https://vrakalab.science/pubs/radiomethylation/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>LogP, a yesterday&#39;s value?</title>
+      <link>https://vrakalab.science/pubs/logp/</link>
+      <pubDate>Thu, 01 Jan 1970 00:33:37 +0000</pubDate>
+      <guid>https://vrakalab.science/pubs/logp/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>
